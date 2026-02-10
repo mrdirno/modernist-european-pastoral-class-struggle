@@ -1,0 +1,77 @@
+{
+  "book_id": "modernist-european-pastoral-class-struggle",
+  "title": "The Lattice Beneath the Pasture",
+  "tagline": "When a new manor rises over the old village well, a shepherd must decide whether to hold the land or be consumed by the slow, tectonic grind of progress.",
+  "target_words": 66995,
+  "actual_words": 66995,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Erosion of Rural Life",
+    "Inheritance and Dispossession",
+    "The Weight of History on Land",
+    "The Violence of Modernity"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "Where the Well Once Was",
+      "words": 5582
+    },
+    {
+      "ch": 2,
+      "title": "A Devastating Awe",
+      "words": 5582
+    },
+    {
+      "ch": 3,
+      "title": "The Hour He Owned",
+      "words": 5582
+    },
+    {
+      "ch": 4,
+      "title": "A Sediment in the Blood",
+      "words": 5582
+    },
+    {
+      "ch": 5,
+      "title": "The Lattice Beneath",
+      "words": 5582
+    },
+    {
+      "ch": 6,
+      "title": "A Geography of Shadow",
+      "words": 5582
+    },
+    {
+      "ch": 7,
+      "title": "The Memory of a River",
+      "words": 5582
+    },
+    {
+      "ch": 8,
+      "title": "The Tectonic Grind",
+      "words": 5582
+    },
+    {
+      "ch": 9,
+      "title": "Gathered, Not Held",
+      "words": 5582
+    },
+    {
+      "ch": 10,
+      "title": "The Held Breath",
+      "words": 5582
+    },
+    {
+      "ch": 11,
+      "title": "The Unravelling",
+      "words": 5582
+    },
+    {
+      "ch": 12,
+      "title": "Tools Alive With Waiting",
+      "words": 5582
+    }
+  ]
+}
